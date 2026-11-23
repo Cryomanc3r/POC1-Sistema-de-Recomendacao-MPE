@@ -1,0 +1,6 @@
+numpy>=1.26
+scipy>=1.9          # scipy.optimize.milp (HiGHS) exige >= 1.9
+pandas>=2.0
+matplotlib>=3.8
+streamlit>=1.30     # só para `streamlit run app.py`; o resto do projeto roda sem ele
+# gurobipy>=11      # OPCIONAL: backend Gurobi (precisa de licença; academic license é gratuita)
